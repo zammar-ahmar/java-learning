@@ -10,12 +10,17 @@
     
 <h1>basic JS</h1>
 <!-- <span id="frnds"></span> -->
+ <input type="text" placeholder="write" class="input">
 
 
  
 
 <script > 
-   
+   const input = document.querySelector(".input")
+
+   input.addEventListener("keydown", (event)=>{
+    console.log(event)
+   })
 </script>   
    
 </body>
